@@ -44,14 +44,12 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Run the notebook with `jupyter notebook`, then open `notebooks/fashion_mnist.ipynb`.
+Run `jupyter notebook` and open `notebooks/fashion_mnist.ipynb`.
 
 Train from the command line:
 ```bash
 python -m src.train --epochs 20 --batch-size 128
 ```
-
-The best validation checkpoint is saved under `artifacts/` (ignored by Git).
 
 Run tests:
 ```bash
