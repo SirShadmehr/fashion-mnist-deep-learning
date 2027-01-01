@@ -2,6 +2,8 @@
 
 A reproducible image-classification project built with **TensorFlow / Keras**. It compares a fully connected **MLP baseline** with a **Convolutional Neural Network (CNN)** on Fashion-MNIST.
 
+> **Project status: In progress.** The repository contains the main MLP/CNN workflow and an additional MLP experiment notebook that is still being developed. Results and completeness should be reviewed as the work progresses.
+
 ## Workflow
 1. Dataset loading and exploratory data analysis
 2. Pixel normalization and stratified validation split
@@ -16,7 +18,9 @@ A reproducible image-classification project built with **TensorFlow / Keras**. I
 ```text
 fashion-mnist-deep-learning/
 ├── .github/workflows/ci.yml
-├── notebooks/fashion_mnist.ipynb
+├── notebooks/
+│   ├── fashion_mnist.ipynb
+│   └── fashion_mnist_mlp_experiment.ipynb  # work in progress
 ├── src/
 │   ├── models.py
 │   └── train.py
@@ -26,6 +30,11 @@ fashion-mnist-deep-learning/
 ├── README.md
 └── requirements.txt
 ```
+
+## Notebooks
+
+- [Main Fashion-MNIST workflow](notebooks/fashion_mnist.ipynb) — the repository's main MLP/CNN notebook.
+- [MLP experiment notebook](notebooks/fashion_mnist_mlp_experiment.ipynb) — an additional notebook added from an ongoing experiment. **This notebook is a work in progress** and still needs cleanup, validation, and further analysis.
 
 ## Quick start
 Python 3.11 is recommended.
